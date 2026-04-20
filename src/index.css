@@ -1,0 +1,15 @@
+@config "../tailwind.config.js";
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: abyss --default;
+}
+@theme {
+  --font-nunito: "Nunito", sans-serif;
+  --font-righteous: "Righteous", sans-serif;
+
+  --dusty-olive: #5f7358ff;
+  --radioactive-grass: #7fe30cff;
+  --black-forest: #004000ff;
+  --brilliant-azure: #1a8af1ff;
+  --canary-yellow: #edf352ff;
+}
